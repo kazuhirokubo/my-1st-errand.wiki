@@ -20,4 +20,8 @@ GET /auth/{code}
   * **Content-Type:** `application/json`
   * **Type:** Object
 
-内容はブログデータ。
+認証成功時
+
+`{"result":true}`
+認証失敗時
+`{"result":false}`
