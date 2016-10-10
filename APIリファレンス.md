@@ -1,0 +1,10 @@
+### FirstErrand
+
+| リソース | 概要 |
+| -------- | ---- |
+| [GET /auth/{code}](api/auth_get.md) | 認証結果を返す |
+| [DELETE /items](api/items_delete.md) | DB内全データを削除する |
+| [GET /items](api/items_get.md) | DB内の全データを取得する |
+| [POST /item](api/item_post.md) | itemを追加する |
+| [PUT /item](api/item_put.md) | itemを更新する |
+| [DELETE /item/{id}](api/item_delete.md) | itemを削除する |
