@@ -20,8 +20,10 @@ GET /auth/{code}
   * **Content-Type:** `application/json`
   * **Type:** Object
 
-認証成功時
+認証成功時   
 
-`{"result":true}`
-認証失敗時
-`{"result":false}`
+`{"result":true}`   
+
+
+認証失敗時   
+`{"result":false}`   
