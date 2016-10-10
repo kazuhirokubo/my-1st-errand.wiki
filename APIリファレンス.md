@@ -2,7 +2,7 @@
 
 | リソース | 概要 |
 | -------- | ---- |
-| [GET /auth/{code}](api/auth_get.md) | 認証結果を返す |
+| [GET /auth/{code}](https://github.com/opdsk/my-1st-errand/wiki/GET--auth-%7Bcode%7D) | 認証結果を返す |
 | [DELETE /items](api/items_delete.md) | DB内全データを削除する |
 | [GET /items](api/items_get.md) | DB内の全データを取得する |
 | [POST /item](api/item_post.md) | itemを追加する |
