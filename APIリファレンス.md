@@ -1,5 +1,7 @@
 ### FirstErrand
 
+# ベースURL
+http://dev.domus.jp/kubox/practice/public
 | リソース | 概要 |
 | -------- | ---- |
 | [GET /auth/{code}](https://github.com/opdsk/my-1st-errand/wiki/GET--auth-%7Bcode%7D) | 認証結果を返す |
