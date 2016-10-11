@@ -20,8 +20,13 @@ API成功時
     "body":"hehuga0",
     "created_at":"2016-10-11 11:03:27",
     "updated_at":""
+  },
+  {
+    "id":"2",
+    "body":"hehuga1",
+    "created_at":"2016-10-11 11:04:27",
+    "updated_at":""
   }
 ]
 ```   
-
 
